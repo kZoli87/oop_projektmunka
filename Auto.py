@@ -7,7 +7,6 @@ class Auto(ABC):
         self._berleti_dij = berleti_dij
         self._berelve = False
 
-
     @abstractmethod
     def berles(self):
         pass
